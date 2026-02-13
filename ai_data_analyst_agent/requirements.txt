@@ -1,0 +1,15 @@
+pandas
+numpy
+matplotlib
+seaborn
+streamlit
+fastapi
+uvicorn
+python-dotenv
+python-multipart
+groq
+python-jose[cryptography]
+passlib[bcrypt]
+bcrypt==4.0.1
+requests
+pytest
